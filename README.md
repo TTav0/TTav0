@@ -7,18 +7,29 @@
 </div>
 
 ---
+
 <img src="assets/banner.jpg" width="100%" alt="banner" />
-### 🥀 ‹ sobre mim ›
 
-```yaml
-nome: Gustavo
-classe: programador
-level: em evolução
-estudando: coloque aqui
-hobbies: [animes, código, música]
-```
+<p align="center">
+<a href="https://www.instagram.com/gustavoiwabi/"><img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/gustavo-b-silva/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:gustavoatsug@gmail.com"><img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
-### ⚔️ ‹ inventário ›
+### 🥀 ‹ about me ›
+
+What's up!<br>
+My name is Gustavo. I'm a Computer Engineering student at UNISAPIENS, based in Porto Velho, Rondônia, Brazil.
+
+Ever since I was a little kid, I've been passionate about technology, especially hardware and space technologies. I'm fascinated by understanding how things work.
+
+I have a strong passion for engineering, hardware development, aerospace technology, robotics, and software. I enjoy creating things and solving complex problems, the kind that drive any engineer a little crazy.
+
+I created this GitHub profile to share my projects and contribute to the technology and engineering community.
+
+*I'm not a genius, just a curious kid who wants to know how the gears turn.*
+
+### ⚔️ ‹ inventory ›
 
 <div align="center">
 
@@ -30,9 +41,7 @@ hobbies: [animes, código, música]
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/atsug/atsug/output/snake.svg" width="100%" alt="cobrinha de contribuições" />
-
-
+<img src="https://raw.githubusercontent.com/SEU_GITHUB/SEU_GITHUB/output/snake.svg" width="100%" alt="cobrinha de contribuições" />
 
 ✦ またね · até a próxima ✦
 
