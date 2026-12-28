@@ -28,16 +28,11 @@ hobbies: [animes, código, música]
 
 ---
 
-<p align="center">
-<img src="assets/chain.gif" width="47%" alt="gif de mangá" />
-<img src="assets/chain1.gif" width="52%" alt="gif de luta" />
-</p>
-
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/atsug/atsug/output/snake.svg" width="100%" alt="cobrinha de contribuições" />
 
-<img src="assets/img1.jpg" width="60%" alt="ilustração em preto e branco" />
+
 
 ✦ またね · até a próxima ✦
 
